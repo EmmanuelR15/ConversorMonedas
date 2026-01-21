@@ -1,4 +1,4 @@
-﻿package com.alura.conversor.service;
+package com.alura.conversor.service;
 
 import com.alura.conversor.model.Conversion;
 

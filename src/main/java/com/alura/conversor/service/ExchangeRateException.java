@@ -1,7 +1,7 @@
-﻿package com.alura.conversor.service;
+package com.alura.conversor.service;
 
 /**
- * ExcepciÃ³n checked para encapsular errores al consumir la API de tasas.
+ * Excepcion checked para encapsular errores al consumir la API de tasas.
  */
 public class ExchangeRateException extends Exception {
     public ExchangeRateException(String message) {

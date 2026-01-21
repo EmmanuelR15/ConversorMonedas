@@ -1,4 +1,4 @@
-﻿package com.alura.conversor.service;
+package com.alura.conversor.service;
 
 import com.google.gson.Gson;
 import com.google.gson.JsonObject;
@@ -12,7 +12,7 @@ import java.net.http.HttpResponse;
 import java.time.Duration;
 
 /**
- * Cliente HTTP encargado de comunicarse con la API pÃºblica exchangerate.host.
+ * Cliente HTTP encargado de comunicarse con la API publica exchangerate.host.
  */
 public class ExchangeRateClient {
 

@@ -1,4 +1,4 @@
-﻿package com.alura.conversor.model;
+package com.alura.conversor.model;
 
 import java.math.BigDecimal;
 import java.util.Objects;

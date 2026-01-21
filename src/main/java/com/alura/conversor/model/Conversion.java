@@ -1,11 +1,11 @@
-﻿package com.alura.conversor.model;
+package com.alura.conversor.model;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
 /**
- * Value Object que describe una conversiÃ³n realizada por el usuario.
+ * Value Object que describe una conversion realizada por el usuario.
  */
 public class Conversion {
     private final String monedaOrigen;

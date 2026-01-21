@@ -1,4 +1,4 @@
-﻿package com.alura.conversor.controller;
+package com.alura.conversor.controller;
 
 import com.alura.conversor.model.Conversion;
 import com.alura.conversor.service.ConversionHistoryService;
@@ -9,13 +9,11 @@ import com.alura.conversor.service.ExchangeRateException;
 import java.io.IOException;
 import java.math.BigDecimal;
 import java.nio.file.Path;
-import java.util.Arrays;
-import java.util.List;
 import java.util.Locale;
 import java.util.Scanner;
 
 /**
- * Controlador principal que expone un menÃº de consola.
+ * Controlador principal que expone un menu de consola.
  */
 public class ConversorController {
 
@@ -24,8 +22,7 @@ public class ConversorController {
     private final Scanner scanner;
 
     public ConversorController() {
-        List<String> monedas = Arrays.asList("USD", "EUR", "ARS", "BRL", "MXN", "CLP");
-        this.conversionService = new ConversionService(new ExchangeRateClient(), monedas);
+        this.conversionService = new ConversionService(new ExchangeRateClient());
         this.historyService = new ConversionHistoryService();
         this.scanner = new Scanner(System.in).useLocale(Locale.US);
     }
@@ -44,22 +41,22 @@ public class ConversorController {
                 case "2" -> mostrarHistorial();
                 case "3" -> guardarHistorial();
                 case "4" -> {
-                    System.out.println("Â¡Hasta pronto!");
+                    System.out.println("Hasta pronto!");
                     continuar = false;
                 }
-                default -> System.out.println("OpciÃ³n no vÃ¡lida, intenta nuevamente.");
+                default -> System.out.println("Opcion no valida, intenta nuevamente.");
             }
         }
     }
 
     private void mostrarMenu() {
         System.out.println("\n================ Conversor de Monedas ================");
-        System.out.println("Elige una opciÃ³n:");
-        System.out.println("1. Realizar una conversiÃ³n");
+        System.out.println("Elige una opcion:");
+        System.out.println("1. Realizar una conversion");
         System.out.println("2. Ver historial de conversiones");
         System.out.println("3. Guardar historial en archivo");
         System.out.println("4. Salir");
-        System.out.print("OpciÃ³n: ");
+        System.out.print("Opcion: ");
     }
 
     private void manejarConversion() {
@@ -79,7 +76,7 @@ public class ConversorController {
                     conversion.getMontoDestino(), conversion.getMonedaDestino(),
                     conversion.getTasaAplicada());
         } catch (NumberFormatException e) {
-            System.out.println("El monto ingresado no es vÃ¡lido.");
+            System.out.println("El monto ingresado no es valido.");
         } catch (ExchangeRateException e) {
             System.out.println("Error al convertir: " + e.getMessage());
         }
@@ -87,7 +84,7 @@ public class ConversorController {
 
     private void mostrarHistorial() {
         if (historyService.estaVacio()) {
-            System.out.println("AÃºn no realizaste conversiones.");
+            System.out.println("Aun no realizaste conversiones.");
             return;
         }
         System.out.println("\nHistorial de conversiones:");
