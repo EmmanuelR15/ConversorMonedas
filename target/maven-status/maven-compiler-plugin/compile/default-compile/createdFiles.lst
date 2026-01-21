@@ -1,7 +1,0 @@
-com\alura\conversor\model\Moneda.class
-com\alura\conversor\service\ExchangeRateClient.class
-com\alura\conversor\service\ConversionHistoryService.class
-com\alura\conversor\service\ExchangeRateException.class
-com\alura\conversor\controller\ConversorController.class
-com\alura\conversor\service\ConversionService.class
-com\alura\conversor\model\Conversion.class
